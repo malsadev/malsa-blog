@@ -144,7 +144,7 @@ which is the same as proving:
 $$    \sum_{i=1}^{n} (x_i-y_i)v_i \geq 0 $$
 While you're reading the proof for the following lemma, keep these properties in mind.
 
-1. $ \frac{v_i}{w_i} \geq \frac{v_j}{w_j} $ because the items are sorted based on density
+1. $ \frac{v_i}{w_i} \geq \frac{v_{i+1}}{w_{i+1}} $ because the items are sorted based on density
 2. if $ a \geq b $ and $ c \geq 0 $ then $ ca \geq cb $
 3. if $ a \leq b $ and $ c \leq 0 $ then $ ca \geq cb $
 
@@ -153,17 +153,9 @@ The next step in the proof is to establish a lemma that guarantees us the follow
 
 $$\sum_{i=1}^{n} (x_i-y_i)\frac{v_i}{w_i}w_i \geq \sum_{i=1}^{n} (x_i-y_i)\frac{v_j}{w_j}w_i $$
 
-You will see that if we are able to prove this, we can factor out the $\frac{v_j}{w_j}$ like so:
+If we can prove this, the rest follows quickly. Since $\frac{v_j}{w_j}$ is a constant, we can factor it out, and because $\sum_{i=1}^{n} (x_i-y_i)w_i \geq 0$, we get:
 
-
-$$\sum_{i=1}^{n} (x_i-y_i)\frac{v_i}{w_i}w_i \geq \frac{v_j}{w_j}\sum_{i=1}^{n} (x_i-y_i)w_i $$ which will immediately allow us to conclude the next line using the property $\sum_{i=1}^{n} (x_i-y_i)w_i \geq 0 $
-
-$$\sum_{i=1}^{n} (x_i-y_i)\frac{v_i}{w_i}w_i \geq \frac{v_j}{w_j}\sum_{i=1}^{n} (x_i-y_i)w_i \geq 0 $$ which is the same as:
-
-$$\sum_{i=1}^{n} (x_i-y_i)\frac{v_i}{w_i}w_i \geq 0 $$ which is the same as:
-
-
-$$\sum_{i=1}^{n} (x_i-y_i)v_i \geq 0 $$
+$$\sum_{i=1}^{n} (x_i-y_i)v_i = \sum_{i=1}^{n} (x_i-y_i)\frac{v_i}{w_i}w_i \geq \frac{v_j}{w_j}\sum_{i=1}^{n} (x_i-y_i)w_i \geq 0 $$
 
 
 
@@ -212,17 +204,11 @@ So:
 
 $$\sum_{i=1}^{n} (x_i-y_i)\frac{v_i}{w_i}w_i \geq \sum_{i=1}^{n} (x_i-y_i)\frac{v_j}{w_j}w_i $$
 
-We can actually factor out the $\frac{v_j}{w_j}$ like so:
+Factoring out the constant $\frac{v_j}{w_j}$ and putting everything together gives a single chain:
 
+$$\sum_{i=1}^{n} (x_i-y_i)v_i = \sum_{i=1}^{n} (x_i-y_i)\frac{v_i}{w_i}w_i \geq \frac{v_j}{w_j}\sum_{i=1}^{n} (x_i-y_i)w_i \geq 0 $$
 
-$$\sum_{i=1}^{n} (x_i-y_i)\frac{v_i}{w_i}w_i \geq \frac{v_j}{w_j}\sum_{i=1}^{n} (x_i-y_i)w_i $$ allowing us to immediately conclude the next line using the property $\sum_{i=1}^{n} (x_i-y_i)w_i \geq 0 $
-
-$$\sum_{i=1}^{n} (x_i-y_i)\frac{v_i}{w_i}w_i \geq \frac{v_j}{w_j}\sum_{i=1}^{n} (x_i-y_i)w_i \geq 0 $$ which is the same as:
-
-$$\sum_{i=1}^{n} (x_i-y_i)\frac{v_i}{w_i}w_i \geq 0 $$ which is the same as:
-
-
-$$\sum_{i=1}^{n} (x_i-y_i)v_i \geq 0 $$
+The first step just rewrites $v_i$ as $\frac{v_i}{w_i}w_i$. The last step holds because $\frac{v_j}{w_j} \geq 0$ and $\sum_{i=1}^{n} (x_i-y_i)w_i \geq 0$. Therefore $V_{greedy} \geq V_{opt}$. $\blacksquare$
 
 
 
