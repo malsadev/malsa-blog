@@ -1,6 +1,6 @@
-baseURL = 'https://example.org/'
+baseURL = 'https://malsadev.github.io/malsa-blog/'
 locale = 'en-us'
-title = 'My New Hugo Project'
+title = 'malsa-blog'
 theme = 'ananke'
 
 [markup.goldmark.extensions.passthrough]
