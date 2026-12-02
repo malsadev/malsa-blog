@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Sun, 26 Jul 2026 00:04:19 -0400</lastBuildDate>
+			<lastBuildDate>Mon, 16 Nov 2026 21:53:54 -0500</lastBuildDate>
 		
 			<atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Greedy</title>
+				<link>http://localhost:1313/posts/greedy-induction/</link>
+				<pubDate>Mon, 16 Nov 2026 21:53:54 -0500</pubDate>
+				<guid>http://localhost:1313/posts/greedy-induction/</guid>
+				<description>&lt;p&gt;Introduction to Greedy algorithms and a look at one proof technique&lt;/p&gt;&#xA;&lt;h1 id=&#34;what-is-greedy&#34;&gt;What is Greedy?&lt;/h1&gt;&#xA;&lt;p&gt;Greedy algorithms are a type of algorithms where the algorithm makes a locally optimal choice to build the solution to the problem. By &amp;ldquo;locally optimal&amp;rdquo;, I mean that the algorithm doesn&amp;rsquo;t seem to consider previous choices when choosing a particular item to build the solution. It solely picks based on a criterion called the &amp;ldquo;Greedy Criterion.&amp;rdquo; Often in practice, we have to transform the input somehow such that the algorithm picks it&amp;rsquo;s locally optimal choices in a way that produces an optimal solution at the end.&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>My First Post</title>
 				<link>http://localhost:1313/posts/my-first-post/</link>
