@@ -1,6 +1,6 @@
 +++
 date = '2026-11-16T21:53:54-05:00'
-draft = true
+draft = false
 title = 'Greedy Algorithms'
 +++
 
